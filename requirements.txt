@@ -1,0 +1,24 @@
+# Core
+langchain
+langchain-core
+langchain-community
+langchainhub          # hub.pull() in Agentic Approach.ipynb
+langgraph             # create_react_agent in Agentic Approach.ipynb
+
+# LLM
+langchain-google-genai    # Gemini
+
+# Database
+sqlalchemy
+pymysql
+cryptography          # needed by PyMySQL for MySQL 8 auth
+
+# Evaluation (Gemini Chatbot (including RAGAS).ipynb)
+ragas
+langchain-groq
+langchain-huggingface
+sentence-transformers
+pandas
+
+# Notebooks
+jupyter
